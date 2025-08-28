@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Grade 12 CAPS — 50 Practice Problems with Step-by-Step Solutions</title>
+  <style>
+    :root{--bg:#f6f8fb;--card:#ffffff;--accent:#0b6cf0;--muted:#546070}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); color:#172236; margin:0; padding:24px}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+    h1{font-size:20px;margin:0}
+    p.lead{margin:4px 0 0;color:var(--muted);font-size:13px}
+    .controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+    input.search{padding:8px 10px;border-radius:8px;border:1px solid #d7dbe6;width:320px}
+    select{padding:8px;border-radius:8px;border:1px solid #d7dbe6}
+    button{background:var(--accent);color:white;border:0;padding:8px 12px;border-radius:8px;cursor:pointer}
+    main{display:grid;grid-template-columns:1fr;gap:12px;max-width:1000px}
+    .card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(17,24,39,0.06);border:1px solid #eef2f7}
+    .meta{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+    .tag{font-size:12px;color:var(--muted);background:#f1f5ff;padding:6px 8px;border-radius:8px}
+    .q{font-weight:600;margin:8px 0}
+    details{margin-top:8px}
+    summary{cursor:pointer;padding:8px;border-radius:8px;background:#fcfdff;border:1px solid #eef2f7}
+    .steps{padding:10px 12px;margin-top:8px;background:#fafbff;border-radius:8px;border:1px dashed #e8eefc}
+    ol{margin:8px 0 0 18px}
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+    @media(min-width:900px){main{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Grade 12 CAPS — 50 Practice Problems (with step-by-step solutions)</h1>
+      <p class="lead">Problems grouped by CAPS topics. Use the search or filter to narrow topics. Click "Show solution" to reveal steps.</p>
+    </div>
+  </header>
+
+  <div class="controls">
+    <input class="search" id="search" placeholder="Search by keyword or number (e.g. 'calculus', 'Q12')">
+    <select id="topicFilter">
+      <option value="all">All topics</option>
+      <option value="algebra">Algebra</option>
+      <option value="functions">Functions</option>
+      <option value="sequences">Sequences & Series</option>
+      <option value="finance">Finance</option>
+      <option value="trigonometry">Trigonometry</option>
+      <option value="calculus">Calculus</option>
+      <option value="geometry">Geometry</option>
+      <option value="statistics">Statistics & Probability</option>
+    </select>
+    <button id="showAll">Show all solutions</button>
+    <button id="hideAll">Hide all</button>
+    <button id="printBtn">Print / Save PDF</button>
+  </div>
+
+  <main id="problems">
+    <!-- Problems list: 50 items. Each .card has data-topic and id Qn -->
+
+    <!-- 1 -->
+    <article class="card" data-topic="algebra" id="Q1">
+      <div class="meta"><span class="tag">Algebra</span><span style="font-size:12px;color:var(--muted)">Q1</span></div>
+      <div class="q">Solve for x: 3x - 7 = 11</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Add 7 to both sides: 3x = 18.</li>
+            <li>Divide both sides by 3: x = 6.</li>
+            <li><strong>Answer:</strong> x = 6.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 2 -->
+    <article class="card" data-topic="algebra" id="Q2">
+      <div class="meta"><span class="tag">Algebra</span><span style="font-size:12px;color:var(--muted)">Q2</span></div>
+      <div class="q">Solve quadratic equation: x^2 - 5x + 6 = 0</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Factorize: x^2 - 5x + 6 = (x-2)(x-3).</li>
+            <li>Set factors to zero: x - 2 = 0 or x - 3 = 0.</li>
+            <li>So x = 2 or x = 3.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 3 -->
+    <article class="card" data-topic="algebra" id="Q3">
+      <div class="meta"><span class="tag">Algebra</span><span style="font-size:12px;color:var(--muted)">Q3</span></div>
+      <div class="q">Solve: (2x+1)/(x-1) = 3</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Multiply both sides by (x-1): 2x + 1 = 3(x-1).</li>
+            <li>Expand right side: 2x + 1 = 3x - 3.</li>
+            <li>Bring terms together: 1 + 3 = 3x - 2x → 4 = x.</li>
+            <li>Check denominator: x ≠ 1, so x = 4 is valid.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 4 -->
+    <article class="card" data-topic="functions" id="Q4">
+      <div class="meta"><span class="tag">Functions</span><span style="font-size:12px;color:var(--muted)">Q4</span></div>
+      <div class="q">Given f(x)=2x^2-3x+1, find f(2) and f(-1)</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>f(2)=2(2)^2 -3(2)+1 = 2*4 -6 +1 = 8-6+1 = 3.</li>
+            <li>f(-1)=2(1) -3(-1)+1 = 2 +3 +1 = 6.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 5 -->
+    <article class="card" data-topic="functions" id="Q5">
+      <div class="meta"><span class="tag">Functions</span><span style="font-size:12px;color:var(--muted)">Q5</span></div>
+      <div class="q">If f(x)=x^2 and g(x)=x+3, find (f∘g)(x) and (g∘f)(x)</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>(f∘g)(x)=f(g(x))=(x+3)^2 = x^2 +6x +9.</li>
+            <li>(g∘f)(x)=g(f(x))=f(x)+3 = x^2 +3.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 6 -->
+    <article class="card" data-topic="sequences" id="Q6">
+      <div class="meta"><span class="tag">Sequences & Series</span><span style="font-size:12px;color:var(--muted)">Q6</span></div>
+      <div class="q">Find the 8th term of arithmetic sequence with a1=5 and d=3.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>nth term: a_n = a_1 + (n-1)d.</li>
+            <li>a_8 = 5 + (8-1)*3 = 5 + 21 = 26.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 7 -->
+    <article class="card" data-topic="sequences" id="Q7">
+      <div class="meta"><span class="tag">Sequences & Series</span><span style="font-size:12px;color:var(--muted)">Q7</span></div>
+      <div class="q">Sum of first 6 terms of geometric sequence with a1=4 and r=2.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Sum formula: S_n = a_1(1 - r^n)/(1 - r) for r≠1.</li>
+            <li>S_6 = 4(1 - 2^6)/(1 - 2) = 4(1 - 64)/(-1) = 4*(-63)/(-1)=252.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 8 -->
+    <article class="card" data-topic="finance" id="Q8">
+      <div class="meta"><span class="tag">Finance</span><span style="font-size:12px;color:var(--muted)">Q8</span></div>
+      <div class="q">Simple interest: P=R4500, rate 6% per annum for 3 years. Find total amount.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Simple interest I = P*r*t = 4500 * 0.06 * 3 = 4500 * 0.18 = 810.</li>
+            <li>Total amount A = P + I = 4500 + 810 = R5310.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 9 -->
+    <article class="card" data-topic="finance" id="Q9">
+      <div class="meta"><span class="tag">Finance</span><span style="font-size:12px;color:var(--muted)">Q9</span></div>
+      <div class="q">Compound interest: R2000 invested at 5% p.a. compounded annually for 4 years. Find amount.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>A = P(1+r)^n = 2000*(1.05)^4.</li>
+            <li>(1.05)^2=1.1025, (1.05)^4=(1.1025)^2≈1.21550625.</li>
+            <li>A ≈ 2000 * 1.21550625 = R2431.01 (rounded to 2 dp).</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 10 -->
+    <article class="card" data-topic="trigonometry" id="Q10">
+      <div class="meta"><span class="tag">Trigonometry</span><span style="font-size:12px;color:var(--muted)">Q10</span></div>
+      <div class="q">In right triangle, opposite = 7, adjacent = 24. Find angle θ opposite side 7.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>tan θ = opposite/adjacent = 7/24.</li>
+            <li>θ = arctan(7/24) ≈ arctan(0.2916667) ≈ 16.26° (to 2 dp).</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 11 -->
+    <article class="card" data-topic="trigonometry" id="Q11">
+      <div class="meta"><span class="tag">Trigonometry</span><span style="font-size:12px;color:var(--muted)">Q11</span></div>
+      <div class="q">Solve for θ in 0°≤θ<360°: sin θ = 1/2.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>General solutions where sin=1/2: θ = 30° + 360k or θ = 150° + 360k.</li>
+            <li>Within 0°–360°: θ = 30° or 150°.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 12 -->
+    <article class="card" data-topic="calculus" id="Q12">
+      <div class="meta"><span class="tag">Calculus</span><span style="font-size:12px;color:var(--muted)">Q12</span></div>
+      <div class="q">Differentiate y = 4x^3 - 5x^2 + 2x.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Use power rule: dy/dx = 12x^2 - 10x + 2.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 13 -->
+    <article class="card" data-topic="calculus" id="Q13">
+      <div class="meta"><span class="tag">Calculus</span><span style="font-size:12px;color:var(--muted)">Q13</span></div>
+      <div class="q">Find stationary points of f(x)=x^3 - 6x^2 + 9x.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>f'(x)=3x^2 -12x +9.</li>
+            <li>Set f'=0: divide by 3 → x^2 -4x +3 =0 → (x-1)(x-3)=0.</li>
+            <li>Stationary points at x=1 and x=3. f(1)=1-6+9=4. f(3)=27 -54 +27=0.</li>
+            <li>So points: (1,4) and (3,0).</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 14 -->
+    <article class="card" data-topic="calculus" id="Q14">
+      <div class="meta"><span class="tag">Calculus</span><span style="font-size:12px;color:var(--muted)">Q14</span></div>
+      <div class="q">Integrate ∫(3x^2 - 4x + 1) dx.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Integrate termwise: ∫3x^2 dx = x^3, ∫-4x dx = -2x^2, ∫1 dx = x.</li>
+            <li>So result: x^3 - 2x^2 + x + C.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 15 -->
+    <article class="card" data-topic="geometry" id="Q15">
+      <div class="meta"><span class="tag">Geometry</span><span style="font-size:12px;color:var(--muted)">Q15</span></div>
+      <div class="q">Find area of triangle with base 10 cm and height 6 cm.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Area = 1/2 * base * height = 0.5 * 10 * 6 = 30 cm².</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 16 -->
+    <article class="card" data-topic="geometry" id="Q16">
+      <div class="meta"><span class="tag">Geometry</span><span style="font-size:12px;color:var(--muted)">Q16</span></div>
+      <div class="q">In circle radius 5 cm, find circumference and area. (Use π≈3.1416)</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Circumference = 2πr = 2*π*5 = 10π ≈ 31.416 cm.</li>
+            <li>Area = πr^2 = π*25 ≈ 78.54 cm².</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 17 -->
+    <article class="card" data-topic="statistics" id="Q17">
+      <div class="meta"><span class="tag">Statistics & Probability</span><span style="font-size:12px;color:var(--muted)">Q17</span></div>
+      <div class="q">Data set: 2,4,6,8,10. Find mean, median, mode, variance (population).</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Mean = (2+4+6+8+10)/5 = 30/5 = 6.</li>
+            <li>Median = middle value = 6. Mode = no repetition → no mode.</li>
+            <li>Variance (population) = average of squared deviations: ((-4)^2+(-2)^2+0^2+2^2+4^2)/5 = (16+4+0+4+16)/5 = 40/5 = 8.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 18 -->
+    <article class="card" data-topic="statistics" id="Q18">
+      <div class="meta"><span class="tag">Statistics & Probability</span><span style="font-size:12px;color:var(--muted)">Q18</span></div>
+      <div class="q">A fair die is rolled. What is probability of getting an even number?</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Even faces: 2,4,6 → 3 outcomes out of 6. Probability = 3/6 = 1/2.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 19 -->
+    <article class="card" data-topic="algebra" id="Q19">
+      <div class="meta"><span class="tag">Algebra</span><span style="font-size:12px;color:var(--muted)">Q19</span></div>
+      <div class="q">Solve simultaneous equations: 2x + y = 7 and x - y = 1.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Add the two equations: (2x+y) + (x-y) = 7 + 1 → 3x = 8 → x = 8/3.</li>
+            <li>Substitute into x - y =1 → 8/3 - y =1 → y = 8/3 -1 = 5/3.</li>
+            <li>Solution: (x,y) = (8/3, 5/3).</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 20 -->
+    <article class="card" data-topic="functions" id="Q20">
+      <div class="meta"><span class="tag">Functions</span><span style="font-size:12px;color:var(--muted)">Q20</span></div>
+      <div class="q">Sketch (describe) transformation: y = (x - 2)^2 + 3 compared to y = x^2.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Horizontal shift right by 2 units (x-2).</li>
+            <li>Vertical shift up by 3 units (+3).</li>
+            <li>Parabola opens upwards; vertex at (2,3).</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 21 -->
+    <article class="card" data-topic="sequences" id="Q21">
+      <div class="meta"><span class="tag">Sequences & Series</span><span style="font-size:12px;color:var(--muted)">Q21</span></div>
+      <div class="q">If arithmetic sequence has terms 7 and 13 as consecutive terms, find common difference and general term.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Difference d = 13 - 7 = 6.</li>
+            <li>General term a_n = a_1 + (n-1)d. If a_1=7 (assuming first of pair is a_n), then a_n = 7 + (n-1)*6.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 22 -->
+    <article class="card" data-topic="finance" id="Q22">
+      <div class="meta"><span class="tag">Finance</span><span style="font-size:12px;color:var(--muted)">Q22</span></div>
+      <div class="q">Bond/money: What is the monthly repayment on a loan of R10,000 at 12% p.a. over 2 years (use monthly compounding). Use formula for annuity repayment: A = P * (i(1+i)^n)/((1+i)^n -1). (Give numeric answer rounded)</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Monthly rate i = 0.12/12 = 0.01. Number of months n = 24.</li>
+            <li>(1+i)^n = 1.01^24 ≈ 1.2682418.</li>
+            <li>A = 10000 * (0.01*1.2682418)/(1.2682418 -1) = 10000*(0.012682418)/(0.2682418) ≈ 10000*0.04728 = R472.80 (approx).</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 23 -->
+    <article class="card" data-topic="trigonometry" id="Q23">
+      <div class="meta"><span class="tag">Trigonometry</span><span style="font-size:12px;color:var(--muted)">Q23</span></div>
+      <div class="q">Prove identity: 1 + tan^2 x = sec^2 x</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Start from 1 + tan^2 x = 1 + (sin^2 x / cos^2 x) = (cos^2 x + sin^2 x)/cos^2 x.</li>
+            <li>Using sin^2 + cos^2 = 1 → = 1/cos^2 x = sec^2 x. Identity proved.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 24 -->
+    <article class="card" data-topic="calculus" id="Q24">
+      <div class="meta"><span class="tag">Calculus</span><span style="font-size:12px;color:var(--muted)">Q24</span></div>
+      <div class="q">Differentiate y = ln(3x^2 + 1)</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>dy/dx = (1/(3x^2+1)) * derivative of inside (6x) → (6x)/(3x^2 +1).</li>
+            <li>This can be simplified to (6x)/(3x^2+1).</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 25 -->
+    <article class="card" data-topic="calculus" id="Q25">
+      <div class="meta"><span class="tag">Calculus</span><span style="font-size:12px;color:var(--muted)">Q25</span></div>
+      <div class="q">Find area under curve y = x between x=0 and x=3.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Integral ∫_0^3 x dx = [1/2 x^2]_0^3 = 1/2 * 9 = 4.5 units².</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 26 -->
+    <article class="card" data-topic="geometry" id="Q26">
+      <div class="meta"><span class="tag">Geometry</span><span style="font-size:12px;color:var(--muted)">Q26</span></div>
+      <div class="q">Prove that the base angles of an isosceles triangle are equal (brief).</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Let triangle ABC with AB = AC. Draw altitude from A to BC meeting at D. Triangles ABD and ACD are congruent (SAS).</li>
+            <li>Therefore ∠B = ∠C. Hence base angles equal.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 27 -->
+    <article class="card" data-topic="statistics" id="Q27">
+      <div class="meta"><span class="tag">Statistics & Probability</span><span style="font-size:12px;color:var(--muted)">Q27</span></div>
+      <div class="q">A bag contains 3 red and 2 blue balls. Two balls drawn without replacement. Find probability both red.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Probability first red = 3/5. Given first red, remaining red =2, total 4 → second red =2/4=1/2.</li>
+            <li>Total probability = (3/5)*(1/2) = 3/10.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 28 -->
+    <article class="card" data-topic="algebra" id="Q28">
+      <div class="meta"><span class="tag">Algebra</span><span style="font-size:12px;color:var(--muted)">Q28</span></div>
+      <div class="q">Factorise fully: x^3 - 2x^2 - x + 2.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Group: (x^3 -2x^2) + (-x +2) = x^2(x-2) -1(x-2).</li>
+            <li>Factor (x-2): (x-2)(x^2 -1) = (x-2)(x-1)(x+1).</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 29 -->
+    <article class="card" data-topic="functions" id="Q29">
+      <div class="meta"><span class="tag">Functions</span><span style="font-size:12px;color:var(--muted)">Q29</span></div>
+      <div class="q">Find inverse of f(x)= (2x - 3)/5 (provide f^{-1}(x)).</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Let y=(2x-3)/5. Swap x and y: x = (2y -3)/5.</li>
+            <li>Solve for y: 5x = 2y -3 → 2y = 5x +3 → y = (5x+3)/2.</li>
+            <li>So f^{-1}(x) = (5x + 3)/2.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 30 -->
+    <article class="card" data-topic="sequences" id="Q30">
+      <div class="meta"><span class="tag">Sequences & Series</span><span style="font-size:12px;color:var(--muted)">Q30</span></div>
+      <div class="q">Find sum to infinity of geometric series with a1=6 and r=1/3.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>For |r|<1, S_inf = a_1/(1-r) = 6/(1 - 1/3) = 6/(2/3) = 9.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 31 -->
+    <article class="card" data-topic="finance" id="Q31">
+      <div class="meta"><span class="tag">Finance</span><span style="font-size:12px;color:var(--muted)">Q31</span></div>
+      <div class="q">A R50 000 loan is repaid by equal yearly payments over 5 years at 10% effective annual interest. Compute annual payment (annuity formula).</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>i = 0.10, n =5. A = P * (i(1+i)^n)/((1+i)^n -1).</li>
+            <li>(1.1)^5 ≈ 1.61051. Numerator: 0.1*1.61051 = 0.161051. Denominator: 0.61051.</li>
+            <li>Factor ≈ 0.161051/0.61051 ≈ 0.263797. So A ≈ 50000 * 0.263797 = R13 189.85 (approx).</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 32 -->
+    <article class="card" data-topic="trigonometry" id="Q32">
+      <div class="meta"><span class="tag">Trigonometry</span><span style="font-size:12px;color:var(--muted)">Q32</span></div>
+      <div class="q">Solve for x (0<x<2π): 2cos x = 1</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>cos x = 1/2. Solutions: x = π/3 and x = 5π/3 in (0,2π).</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 33 -->
+    <article class="card" data-topic="calculus" id="Q33">
+      <div class="meta"><span class="tag">Calculus</span><span style="font-size:12px;color:var(--muted)">Q33</span></div>
+      <div class="q">Differentiate y = e^{2x}.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>dy/dx = 2e^{2x} by chain rule.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 34 -->
+    <article class="card" data-topic="geometry" id="Q34">
+      <div class="meta"><span class="tag">Geometry</span><span style="font-size:12px;color:var(--muted)">Q34</span></div>
+      <div class="q">In triangle ABC, AB=13, BC=14, AC=15. Find area using Heron's formula.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Semiperimeter s = (13+14+15)/2 = 42/2 = 21.</li>
+            <li>Area = √(s(s-a)(s-b)(s-c)) = √(21*(21-13)*(21-14)*(21-15)) = √(21*8*7*6).</li>
+            <li>Compute product = 21*8*7*6 = 7056. √7056 = 84. So area = 84 (units²).</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 35 -->
+    <article class="card" data-topic="statistics" id="Q35">
+      <div class="meta"><span class="tag">Statistics & Probability</span><span style="font-size:12px;color:var(--muted)">Q35</span></div>
+      <div class="q">A test has mean 70 and standard deviation 8. If scores are normally distributed, what is z-score for 86?</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>z = (X - μ)/σ = (86 - 70)/8 = 16/8 = 2.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 36 -->
+    <article class="card" data-topic="algebra" id="Q36">
+      <div class="meta"><span class="tag">Algebra</span><span style="font-size:12px;color:var(--muted)">Q36</span></div>
+      <div class="q">Solve inequality: 2x - 5 < 3x + 1</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Bring x terms: -5 -1 < 3x -2x → -6 < x.</li>
+            <li>So x > -6 (note direction stays since we didn't multiply by negative).</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 37 -->
+    <article class="card" data-topic="functions" id="Q37">
+      <div class="meta"><span class="tag">Functions</span><span style="font-size:12px;color:var(--muted)">Q37</span></div>
+      <div class="q">Determine x-intercepts of y = x^2 - 4x + 3.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Factorize: (x-1)(x-3)=0 → x=1 or x=3.</li>
+            <li>So x-intercepts at (1,0) and (3,0).</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 38 -->
+    <article class="card" data-topic="sequences" id="Q38">
+      <div class="meta"><span class="tag">Sequences & Series</span><span style="font-size:12px;color:var(--muted)">Q38</span></div>
+      <div class="q">If a geometric sequence has sum to infinity 8 and first term 6, find r.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>S_inf = a/(1 - r) = 8 → 6/(1 - r) = 8.</li>
+            <li>Cross-multiply: 6 = 8(1 - r) → 6 = 8 - 8r → 8r = 2 → r = 1/4.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 39 -->
+    <article class="card" data-topic="trigonometry" id="Q39">
+      <div class="meta"><span class="tag">Trigonometry</span><span style="font-size:12px;color:var(--muted)">Q39</span></div>
+      <div class="q">Find exact value of sin 45° and cos 45°.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>sin 45° = cos 45° = √2/2.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 40 -->
+    <article class="card" data-topic="calculus" id="Q40">
+      <div class="meta"><span class="tag">Calculus</span><span style="font-size:12px;color:var(--muted)">Q40</span></div>
+      <div class="q">Differentiate y = x sin x.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Use product rule: y' = (d/dx x) * sin x + x * cos x = sin x + x cos x.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 41 -->
+    <article class="card" data-topic="geometry" id="Q41">
+      <div class="meta"><span class="tag">Geometry</span><span style="font-size:12px;color:var(--muted)">Q41</span></div>
+      <div class="q">Find equation of circle center (2,-1) radius 4.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Equation: (x - 2)^2 + (y + 1)^2 = 16.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 42 -->
+    <article class="card" data-topic="statistics" id="Q42">
+      <div class="meta"><span class="tag">Statistics & Probability</span><span style="font-size:12px;color:var(--muted)">Q42</span></div>
+      <div class="q">From a sample of 50 students, 20 passed. Construct a 95% CI for proportion (approx using z=1.96).</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>p̂ = 20/50 = 0.4. Standard error = sqrt(p̂(1-p̂)/n) = sqrt(0.4*0.6/50) ≈ sqrt(0.24/50)=sqrt(0.0048)=0.06928.</li>
+            <li>Margin = 1.96*0.06928 ≈ 0.1358. CI = 0.4 ± 0.1358 → (0.2642, 0.5358).</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 43 -->
+    <article class="card" data-topic="algebra" id="Q43">
+      <div class="meta"><span class="tag">Algebra</span><span style="font-size:12px;color:var(--muted)">Q43</span></div>
+      <div class="q">Solve: x^2 + 4x + 5 = 0 (complex roots)</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Discriminant Δ = 16 - 20 = -4. Roots = (-4 ± √-4)/2 = (-4 ± 2i)/2 = -2 ± i.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 44 -->
+    <article class="card" data-topic="functions" id="Q44">
+      <div class="meta"><span class="tag">Functions</span><span style="font-size:12px;color:var(--muted)">Q44</span></div>
+      <div class="q">Given f(x)=1/(x-2). State domain and vertical asymptote.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Domain: all real x except x=2.</li>
+            <li>Vertical asymptote at x = 2.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 45 -->
+    <article class="card" data-topic="sequences" id="Q45">
+      <div class="meta"><span class="tag">Sequences & Series</span><span style="font-size:12px;color:var(--muted)">Q45</span></div>
+      <div class="q">Arithmetic sequence: sum of first n terms is S_n = 2n^2 + 3n. Find a_n and common difference d.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>a_n = S_n - S_{n-1} = (2n^2 + 3n) - (2(n-1)^2 + 3(n-1)).</li>
+            <li>Compute S_{n-1} = 2(n^2 -2n +1) + 3n -3 = 2n^2 -4n +2 +3n -3 = 2n^2 - n -1.</li>
+            <li>a_n = (2n^2 +3n) - (2n^2 - n -1) = 4n +1.</li>
+            <li>Common difference d = a_{n} - a_{n-1} = (4n+1) - (4(n-1)+1) = 4.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 46 -->
+    <article class="card" data-topic="finance" id="Q46">
+      <div class="meta"><span class="tag">Finance</span><span style="font-size:12px;color:var(--muted)">Q46</span></div>
+      <div class="q">If VAT is 15% and an item sells for R920 including VAT, find price before VAT.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Let price before VAT = P. Then P*(1+0.15) = 920 → 1.15P = 920.</li>
+            <li>P = 920/1.15 = 800. So price before VAT = R800.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 47 -->
+    <article class="card" data-topic="trigonometry" id="Q47">
+      <div class="meta"><span class="tag">Trigonometry</span><span style="font-size:12px;color:var(--muted)">Q47</span></div>
+      <div class="q">Using unit circle, evaluate cos(π) and sin(π/2).</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>cos(π) = -1. sin(π/2) = 1.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 48 -->
+    <article class="card" data-topic="calculus" id="Q48">
+      <div class="meta"><span class="tag">Calculus</span><span style="font-size:12px;color:var(--muted)">Q48</span></div>
+      <div class="q">Find derivative of y = (3x + 1)/(x - 2) using quotient rule.</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Quotient rule: y' = ( (3)(x-2) - (3x+1)(1) ) / (x-2)^2.</li>
+            <li>Simplify numerator: (3x -6) - (3x +1) = 3x -6 -3x -1 = -7.</li>
+            <li>So y' = -7/(x-2)^2.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 49 -->
+    <article class="card" data-topic="geometry" id="Q49">
+      <div class="meta"><span class="tag">Geometry</span><span style="font-size:12px;color:var(--muted)">Q49</span></div>
+      <div class="q">A right cone has radius 3 cm and height 4 cm. Find slant height and lateral surface area (use π≈3.1416).</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>Slant height l = √(r^2 + h^2) = √(9 +16) = √25 =5 cm.</li>
+            <li>Lateral surface area = π r l = π *3 *5 = 15π ≈ 47.124 cm².</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+
+    <!-- 50 -->
+    <article class="card" data-topic="statistics" id="Q50">
+      <div class="meta"><span class="tag">Statistics & Probability</span><span style="font-size:12px;color:var(--muted)">Q50</span></div>
+      <div class="q">Given probability distribution: P(X=0)=0.2, P(X=1)=0.5, P(X=2)=0.3. Find E(X) and Var(X).</div>
+      <details>
+        <summary>Show solution</summary>
+        <div class="steps">
+          <ol>
+            <li>E(X) = 0*0.2 + 1*0.5 + 2*0.3 = 0 +0.5 +0.6 = 1.1.</li>
+            <li>E(X^2) = 0^2*0.2 +1^2*0.5 +4*0.3 = 0 +0.5 +1.2 = 1.7.</li>
+            <li>Var(X) = E(X^2) - [E(X)]^2 = 1.7 - (1.1)^2 = 1.7 -1.21 = 0.49.</li>
+          </ol>
+        </div>
+      </details>
+    </article>
+    <section class="ai-solver">
+        <h2>AI Math Solver</h2>
+        <textarea id="userProblem" placeholder="Enter your Grade 12 math problem here..."></textarea>
+        <button onclick="solveProblem()">Solve with AI</button>
+        <pre id="solutionOutput"></pre>
+      </section>
+  </main>
+
+  <footer>
+    <p>File generated: Grade 12 CAPS practice set — 50 problems. You can filter topics, search by keywords, expand solutions, and print this page.</p>
+  </footer>
+
+  <script>
+    const search = document.getElementById('search');
+    const topicFilter = document.getElementById('topicFilter');
+    const problems = document.getElementById('problems');
+    const showAllBtn = document.getElementById('showAll');
+    const hideAllBtn = document.getElementById('hideAll');
+    const printBtn = document.getElementById('printBtn');
+
+    function filterProblems(){
+      const q = search.value.trim().toLowerCase();
+      const topic = topicFilter.value;
+      Array.from(problems.children).forEach(card=>{
+        const text = card.innerText.toLowerCase();
+        const matchesTopic = (topic==='all') || (card.dataset.topic===topic);
+        const matchesQuery = q === '' || text.includes(q);
+        card.style.display = (matchesTopic && matchesQuery) ? '' : 'none';
+      });
+    }
+
+    search.addEventListener('input', filterProblems);
+    topicFilter.addEventListener('change', filterProblems);
+
+    showAllBtn.addEventListener('click', ()=>{
+      document.querySelectorAll('details').forEach(d=>d.open=true);
+    });
+    hideAllBtn.addEventListener('click', ()=>{
+      document.querySelectorAll('details').forEach(d=>d.open=false);
+    });
+    printBtn.addEventListener('click', ()=>{ window.print(); });
+    async function solveProblem() {
+  const problem = document.getElementById("userProblem").value;
+
+  // Wrap problem in your stepwise correctness prompt template
+  const prompt = `
+You are a math tutor for Grade 12 CAPS curriculum.
+Solve the following problem step by step, clearly explaining each step.
+
+Problem: ${problem}
+`;
+
+  const response = await fetch("https://api.openai.com/v1/chat/completions", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer YOUR_API_KEY"  // replace with your key
+    },
+    body: JSON.stringify({
+      model: "gpt-4o-mini",   // or your chosen model
+      messages: [{ role: "user", content: prompt }],
+      temperature: 0.2
+    })
+  });
+
+  const data = await response.json();
+  document.getElementById("solutionOutput").textContent =
+    data.choices[0].message.content;
+  </script>
+</body>
+</html>

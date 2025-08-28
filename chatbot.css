@@ -1,0 +1,38 @@
+*
+{
+    padding: 0;
+    margin: 0;
+}
+main
+{
+    width: 50%;
+    height: 50vh;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    background-color: #b15151;
+    margin-inline: auto;
+    margin-top: 20vh;
+    border-radius: 5px;
+}
+h1
+{
+    text-align:center ;
+}
+.question
+{
+    margin-top: 39vh;
+    margin-left:2%;
+}
+input
+{
+    width: 60%;
+    height: 3vh;
+    border: none;
+    border-radius: 3px;
+}
+button
+{
+    width: 33%;
+    height: 3vh;
+    border: none;
+    border-radius: 3px;
+}
